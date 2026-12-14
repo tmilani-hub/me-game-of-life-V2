@@ -4,8 +4,9 @@ let vie_donne_vie = 3;
 let vie_min = 2;
 let vie_max = 3;
 
-cellules.push(_corp(1, 1), _corp(0, 1), _corp(1, 0));
+cellules.push(_corp(1, 0), _corp(2, 0), _corp(3, 0));
 
+console.log(cellules);
 cellules = gen_cellules(cellules);
 console.log(cellules);
 
