@@ -1,28 +1,16 @@
-let cellules = []; // ne contient que des cellules vivante
-
 let vie_donne_vie = 3;
 let vie_min = 2;
 let vie_max = 3;
 
-cellules.push(_corp(1, 0), _corp(2, 0), _corp(3, 0));
+let tab = [];
 
-console.log(cellules);
-
-cellules = gen_cellules(cellules);
-console.log(cellules);
-
-// cellules = gen_cellules(cellules);
-// console.log(cellules);
-
-// cellules = gen_cellules(cellules);
-// console.log(cellules);
-
-// cellules = gen_cellules(cellules);
-// console.log(cellules);
+// tab = gen_cellules(tab);
 
 // prend en entrée un tableau de cellule ( _corp ) et retourne un nouveau tableau avec chaque cellule leur nombre de voisine et leurs id
-function gen_cellules(cellules) {
+function gen_cellules(cellules = []) {
 	let mortes = [];
+
+	console.log(cellules, "\n/\n");
 
 	cellules.forEach((cellule) => {
 		cellule.voisine_id = get_voisines_id_viv(
@@ -47,7 +35,7 @@ function gen_cellules(cellules) {
 			cellules,
 		);
 
-		morte["next_etat"] = next_etat(morte, cellules);
+		morte.next_etat = next_etat(morte, cellules);
 	});
 
 	next_gen(cellules);
@@ -145,22 +133,23 @@ function get_voisines_id_viv(voisines, cellules) {
 }
 
 // passe une gen (c'est juste passer)
-function next_gen(cellules) {
-	for (let i = 0; i < cellules.length; i++) {
-		cellules[i].etat = cellules.next_etat;
-		cellules[i].next_etat = null;
+function next_gen(tab = []) {
+	for (let i = 0; i < tab.length; i++) {
+		tab[i].etat = tab[i].next_etat;
+		tab[i].next_etat = null;
 
-		if (!cellules[i].etat) {
-			cellules.splice(i, 1);
+		if (!tab[i].etat) {
+			tab.splice(i, 1);
+			i--;
 		}
 	}
 
-	return cellules;
+	return tab;
 }
 
 function transfer(tab1, tab2) {
 	tab1.forEach((elem) => {
-		if (elem.etat) {
+		if (elem.etat && !tab2.some((cellule) => cellule.id === elem.id)) {
 			tab2.push(elem);
 		}
 	});
@@ -170,15 +159,7 @@ function transfer(tab1, tab2) {
 
 // supprime les doublons d'un tableau
 function suppr_doublon(tabs) {
-	for (let i = 0; i < tabs.length; i++) {
-		for (let o = 0; o < tabs.length; o++) {
-			if (tabs[i].id == tabs[o].id) {
-				tabs.splice(o, 1);
-			}
-		}
-	}
-
-	return tabs;
+	return [...new Map(tabs.map((elem) => [elem.id, elem])).values()];
 }
 
 // créer une cellule qui devra étre mise dans le tableau.
