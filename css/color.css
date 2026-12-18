@@ -1,38 +1,19 @@
-:root {
-    --primary: #fba0fb;
-    --primary-container: #ea69f3;
+:root.basique_mode {
+    --background: white;
+    --content: rgb(0, 0, 0);
 
-    --secondary: #40e1fc;
-    --secondary-container: #01c3df;
+    --color: rgb(252, 252, 252);
 
-    --tertiary: #b1ce42;
-    --tertiary-container: #8ea728;
-
-    --surface: #141123;
-    --surface-container: #1d1a2e;
-    --surface-bright: #322f45;
-
-    --error: #ffaca3;
-    --error-container: #8c0813;
-
-    --background: #141123;
-
-    --inverse-primary: #90219d;
-    --inverse-surface: #e2d8fd;
-
-    --outline: #947f90;
-    --outline-variant: #473a46;
-    --outsmart: #d4c1d2;
+    --sun: black;
+    --moon: white;
 }
 
-.color_orange {
-    color: var(--error);
-}
+:root.nigth_mode {
+    --content: rgb(185, 185, 185);
+    --background: black;
 
-.color_blue {
-    color: var(--secondary);
-}
+    --color: rgb(255, 255, 255);
 
-.color_green {
-    color: var(--tertiary);
+    --sun: white;
+    --moon: black;
 }

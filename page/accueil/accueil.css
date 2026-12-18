@@ -1,19 +1,9 @@
 body {
-    --sun: black;
-    --moon: white;
-    --content: rgb(0, 0, 0);
-    --color: rgb(252, 252, 252);
-    --background: white;
     color: rgb(255, 255, 255);
     transition: 0.35s;
 }
 
 body.dark-mode {
-    --sun: white;
-    --moon: black;
-    --content: rgb(185, 185, 185);
-    --color: rgb(255, 255, 255);
-    --background: black;
     color: white;
     background-color: var(--background);
 }
