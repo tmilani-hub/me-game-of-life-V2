@@ -3,8 +3,11 @@ let vie_min = 2;
 let vie_max = 3;
 
 let tab = [];
+tab.push(_corp(0, 0));
+tab.push(_corp(1, 0));
+tab.push(_corp(2, 0));
 
-// tab = gen_cellules(tab);
+tab = gen_cellules(tab);
 
 // prend en entrée un tableau de cellule ( _corp ) et retourne un nouveau tableau avec chaque cellule leur nombre de voisine et leurs id
 function gen_cellules(cellules = []) {

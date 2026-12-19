@@ -1,41 +1,36 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <link rel="stylesheet" href="/css/font.css" />
-        <!-- 	Ubuntu, Space_Mono, Space_Grotesk, number_font	 -->
-        <link rel="stylesheet" href="/css/reset.css" />
-        <link rel="stylesheet" href="/css/class.css" />
-        <link rel="stylesheet" href="/css/color.css" />
+    <link rel="stylesheet" href="/css/font.css" />
+    <!-- 	Ubuntu, Space_Mono, Space_Grotesk, number_font	 -->
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/class.css" />
+    <link rel="stylesheet" href="/css/color.css" />
 
-        <link rel="stylesheet" href="./accueil.css" />
+    <link rel="stylesheet" href="/page/header.css" />
+    <link rel="stylesheet" href="./accueil.css" />
 
-        <link
-            rel="shortcut icon"
-            href="/assets/ico/play.ico"
-            type="image/x-icon"
-        />
+    <link rel="shortcut icon" href="/assets/ico/play.ico" type="image/x-icon" />
 
-        <title>Game of life</title>
-    </head>
-    <body class="flex flex_center flex_column Ubuntu">
-        <header class="flex flex_row flex_start gap_16px">
-            <img src="/assets/img/logoBlack.webp" alt="logo principal" />
+    <title>Game of life</title>
+  </head>
+  <body class="flex flex_center flex_column Ubuntu">
+    <header class="flex flex_row flex_start gap_16px">
+      <label for="theme_switch"></label>
+      <button id="theme_switch" class="btn btn_switcher" type="button"></button>
+    </header>
+    <section class="flex flex_column flex_center gap_16px">
+      <img id="logo" src="/assets/img/logoBlack.webp" alt="logo principal" />
+      <h1>Bienvenue</h1>
+      <h2>sur le jeu de la vie de john conway</h2>
 
-            <label for="theme_switch"></label>
-            <button id="theme_switch" class="btn btn_switcher" type="button">
-            </button>
-        </header>
-        <section class="flex flex_column flex_center gap_16px">
-            <h1>Bienvenue</h1>
-            <h2>sur le jeu de la vie de john conway</h2>
+      <button class="btn_normal">lancer le jeu</button>
+    </section>
 
-            <button class="btn_normal">Lancer le jeu</button>
-        </section>
-
-        <script src="/js/programe.js"></script>
-        <script src="./app.js"></script>
-    </body>
+    <script src="/js/programe.js"></script>
+    <script src="./app.js"></script>
+  </body>
 </html>

@@ -1,72 +1,9 @@
 body {
-    color: rgb(255, 255, 255);
-    transition: 0.35s;
+  background-color: var(--background);
 }
 
-body.dark-mode {
-    color: white;
-    background-color: var(--background);
-}
-
-.theme-switch input {
-    display: none;
-}
-
-.theme-switch {
-    position: relative;
-
-    width: 9%;
-    height: 45px;
-}
-
-.switch-track {
-    position: absolute;
-    background: var(--content);
-    inset: 0;
-
-    border-radius: 999px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-
-    transition: var(--background) 0.5s;
-}
-
-.switch-thumb {
-    position: absolute;
-    left: 3px;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background: var(--color);
-    transition: transform 0.35s;
-    z-index: 1;
-}
-
-.icon {
-    z-index: 9;
-}
-
-.sunSVG path {
-    fill: var(--sun);
-    position: absolute;
-    top: 4px;
-    left: 5px;
-}
-
-.moonSVG path {
-    position: absolute;
-    top: 4px;
-    right: 5px;
-    fill: var(--moon);
-}
-
-.theme-switch input:checked + .switch-track {
-    background: #222;
-}
-
-.theme-switch input:checked + .switch-track .switch-thumb {
-    transform: translateX(48px);
-    background: var(--color);
+#logo {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
 }

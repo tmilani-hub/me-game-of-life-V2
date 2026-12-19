@@ -1,19 +1,19 @@
 :root.basique_mode {
-    --background: white;
-    --content: rgb(0, 0, 0);
+  --background: white;
+  --content: rgb(202, 202, 202);
 
-    --color: rgb(252, 252, 252);
+  --color: rgb(252, 252, 252);
 
-    --sun: black;
-    --moon: white;
+  --sun: black;
+  --moon: white;
 }
 
 :root.nigth_mode {
-    --content: rgb(185, 185, 185);
-    --background: black;
+  --background: black;
+  --content: rgb(185, 185, 185);
 
-    --color: rgb(255, 255, 255);
+  --color: rgb(255, 255, 255);
 
-    --sun: white;
-    --moon: black;
+  --sun: white;
+  --moon: black;
 }
