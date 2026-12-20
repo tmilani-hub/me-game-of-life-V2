@@ -1,19 +1,19 @@
 :root.basique_mode {
-  --background: white;
-  --content: rgb(202, 202, 202);
+    --background: white;
+    --content: rgb(51, 51, 51);
 
-  --color: rgb(252, 252, 252);
-
-  --sun: black;
-  --moon: white;
+    --color: rgb(32, 32, 32);
+    --invert-color: rgb(247, 247, 247);
+    --border-color: rgba(0, 0, 0, 1);
+    --color-a: rgb(129, 25, 255);
 }
 
-:root.nigth_mode {
-  --background: black;
-  --content: rgb(185, 185, 185);
+:root.night_mode {
+    --background: rgba(28, 28, 28, 0.929);
+    --content: rgba(235, 235, 235, 0.946);
 
-  --color: rgb(255, 255, 255);
-
-  --sun: white;
-  --moon: black;
+    --color: rgb(247, 247, 247);
+    --invert-color: rgb(32, 32, 32);
+    --border-color: rgb(239, 239, 239);
+    --color-a: rgba(115, 0, 255, 0.993);
 }

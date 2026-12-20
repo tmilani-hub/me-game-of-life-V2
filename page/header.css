@@ -1,26 +1,22 @@
-* {
-  color: var(--color);
-  transition: 0.35s;
-}
-
-p {
-  font-family: var(--basic-font);
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--title-font);
-}
-
 header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  min-height: 60px;
-  padding: 0 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    min-height: 50px;
+    padding: 5px 25px;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn_switcher {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    padding: 6px;
+    border-radius: 99px;
+}
+
+.btn_switcher:hover {
+  background-color: rgba(161, 206, 254, 0.999);
 }

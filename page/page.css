@@ -1,0 +1,66 @@
+* {
+    color: var(--color);
+    transition: 0.35s;
+}
+
+body {
+    background-color: var(--background);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--title-font);
+    letter-spacing: 1.7px;
+}
+
+p {
+    font-family: var(--basic-font);
+    letter-spacing: 1.2px;
+}
+
+a {
+    font-family: var(--basic-font);
+    font-weight: 400;
+    letter-spacing: 1.2px;
+    color: var(--color-a);
+    text-decoration: none;
+    border: 1.6px solid var(--color-a);
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+a:hover {
+    background-color: var(--color-a);
+    color: white;
+}
+
+.btn {
+    background-color: transparent;
+    padding: 4px;
+
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    letter-spacing: 1.3px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--content);
+    color: var(--invert-color);
+}
+
+.original {
+    font-family: var(--original-font);
+    font-size: 22px;
+    font-weight: 400;
+    padding: 6px 12px;
+}
